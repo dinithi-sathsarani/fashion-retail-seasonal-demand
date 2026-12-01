@@ -12,5 +12,5 @@ INFERENCE_OUTPUT_PATH = "outputs/predictions.csv"
 TARGET_COL = "units_sold"
 PRED_COL = "units_sold_pred"
 
-FEATURE_COLS = ["store_id", "category", "month", "quarter", "week_of_year", "month_sin", "month_cos", "is_weekend", "discount_pct"]
+FEATURE_COLS = ["store_id", "category", "month", "quarter", "week_of_year", "month_sin", "month_cos", "is_weekend", "discount_pct", "is_month_start"]
 CATEGORICAL_COLS = ["store_id", "category"]
