@@ -17,6 +17,8 @@ def add_features(df: pd.DataFrame) -> pd.DataFrame:
     # December and January are neighbours on the calendar, so encode the month on a circle
     df["month_sin"] = np.sin(2 * np.pi * df["month"] / 12)
     df["month_cos"] = np.cos(2 * np.pi * df["month"] / 12)
+    # salary is usually paid at month start, so shopping goes up in the first days
+    df["is_month_start"] = df["date"].dt.is_month_start.astype(int)
     return df
 
 
